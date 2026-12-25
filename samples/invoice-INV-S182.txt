@@ -1,0 +1,19 @@
+BILL TO: Upland Farm Cooperative | 804 Orchard Road, Clearford, VT 05999
+FROM: Juniper Street Furniture Co.
+Purchase order: PO-15326
+Customer no.: C-1716
+Ship to: Northfield warehouse, 843 Prospect Way, Millbrook, PA 19999
+Document: INV-S182 | 2026-08-19 | USD
+
+Amount | Unit price | Quantity | Code | Goods
+1930.56 | 160.88 | 12 box | NI-249 | Nitrile gloves, medium, box of 100
+247.80 | 24.78 | 10 ream | CO-200 | Copy paper, letter, 500 sheets
+7959.36 | 165.82 | 48 pc | SU-298 | Surge protector, 6 outlets
+180.15 | 36.03 | 5 pc | SH-305 | Shipping box, 12 x 12 x 8
+221.44 | 55.36 | 4 pc | ST-214 | Steel shelf bracket, 10 inch
+
+AMOUNT DUE: 11461.50
+of which tax (8.75%): 922.19
+before tax: 10539.31
+
+Payment due within 30 days.
