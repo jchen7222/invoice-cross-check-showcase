@@ -17,21 +17,7 @@ documents agree.
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Invoice and<br/>packing list] --> B[One model reads]
-    B --> C[Rules without AI<br/>sums, quantities, evidence]
-    B --> D[Other models check]
-    C --> E{Problem<br/>found?}
-    D --> E
-    E -- no --> F[Pass]
-    E -- yes --> G[One model corrects,<br/>rules run again]
-    G --> H{Settled?}
-    H -- yes --> I[Corrected]
-    H -- no --> J[A person decides]
-    F -. random sample .-> J
-    I -. random sample .-> J
-```
+![One model reads the documents. Rules without AI and models from other providers check the result. It passes, is corrected, or goes to a person.](images/how-it-works.png)
 
 - **Agreement is not proof.** Every value must be found in the printed text, even if all models agree on it.
 - **Nothing is changed to make documents match.** A wrong total on the invoice stays as printed and is reported.
